@@ -36,3 +36,11 @@ verouderde runpoging en HEAD-wijziging vóór merge. Volledige `mvn verify` incl
 architectuur, module-API-conventies en PostgreSQL/Testcontainers op 5 december 2026 groen.
 Er zijn voor deze bouwtest geen echte GitHub-runs herstart of PR's via de nieuwe API gemerged.
 Live normale login/lees-API volgt na deployment; write-gates worden zonder productieactie getest.
+
+## Begrensde storylijst voor de assistent
+
+`GET /api/v1/stories/assistant-page?after=SF-123` gebruikt dezelfde normale dashboardauthenticatie.
+Maximaal 50 compacte stories, lexicografisch op onveranderlijke key; `nextCursor` is de laatste
+key wanneer een volgende pagina bestaat. Beschrijvingen, comments en dashboardbijlagen ontbreken
+bewust; de bestaande storydetailroute blijft beschikbaar. Nieuwe keys vóór de cursor verschijnen
+bij een nieuwe lezing vanaf pagina één. Geen schrijf- of AI-aanroep en geen wijziging aan de frontendlijst.
