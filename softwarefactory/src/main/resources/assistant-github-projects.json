@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "projects": {
+    "agent-runtime": "robbertvdzon/agent-runtime",
+    "backup": "robbertvdzon/backup",
+    "facturatie": "robbertvdzon/facturatie",
+    "hkh": "robbertvdzon/hkh",
+    "hkh-autopilot": "robbertvdzon/hkh-autopilot",
+    "hkh-workflow": "robbertvdzon/hkh-workflow",
+    "invest": "robbertvdzon/invest",
+    "maceclubheemskerk": "robbertvdzon/maceclubheemskerk",
+    "personal-news-feed-by-claude-code": "robbertvdzon/personal-news-feed-by-claude-code",
+    "product-factory": "robbertvdzon/product-factory",
+    "pvdd": "robbertvdzon/pvdd",
+    "robberts-assistent": "robbertvdzon/robberts-assistent",
+    "robberts-infrastructure": "robbertvdzon/robberts-infrastructure",
+    "softwarefactory": "robbertvdzon/software-factory",
+    "tc": "robbertvdzon/tc",
+    "telefoonhouder": "robbertvdzon/telefoonhouder"
+  }
+}
