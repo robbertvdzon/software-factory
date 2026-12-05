@@ -7,14 +7,14 @@ import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 
 class AssistantStoriesPageTest {
-    private fun issue(index: Int) = TrackerIssue(key = "SF-$index", summary = "s".repeat(900),
+    private fun issue(index: Int) = TrackerIssue(key = "hkh-autopilot-$index", summary = "s".repeat(900),
         description = "SECRET_DESCRIPTION".repeat(10000), status = "open",
         fields = TrackerIssueFields(targetRepo = null, aiPhase = null, aiTokenBudget = null,
             aiTokensUsed = null, agentStartedAt = null, paused = false, error = null), comments = emptyList())
 
     @Test
     fun `grote beschrijvingen ontbreken en elke key staat op precies een vervolgpagina`() {
-        val data = StoriesPageData((1..61).map(::issue), emptyMap(), emptyList(), mergedStoryKeys = setOf("SF-1", "SF-61"))
+        val data = StoriesPageData((1..61).map(::issue), emptyMap(), emptyList(), mergedStoryKeys = setOf("hkh-autopilot-1", "hkh-autopilot-61"))
         val first = AssistantStoriesPage.from(data, null)
         assertEquals(50, first.issues.size)
         val second = AssistantStoriesPage.from(data.copy(issues = data.issues.reversed()), first.nextCursor)
