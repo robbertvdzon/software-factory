@@ -16,7 +16,7 @@ resources:
 images:
 - name: ghcr.io/robbertvdzon/software-factory-backend
   newName: ghcr.io/robbertvdzon/software-factory-backend
-  newTag: sha-0aa190c
+  newTag: sha-66322b1
 - name: ghcr.io/robbertvdzon/software-factory-frontend
   newName: ghcr.io/robbertvdzon/software-factory-frontend
   newTag: sha-0aa190c
