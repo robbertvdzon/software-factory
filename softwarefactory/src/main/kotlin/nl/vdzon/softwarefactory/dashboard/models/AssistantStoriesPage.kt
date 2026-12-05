@@ -4,7 +4,7 @@ package nl.vdzon.softwarefactory.dashboard.models
 data class AssistantStoriesPage(val issues: List<AssistantStory>, val mergedStoryKeys: Set<String>, val nextCursor: String?) {
     companion object {
         fun from(data: StoriesPageData, after: String?): AssistantStoriesPage {
-            require(after == null || after.matches(Regex("[A-Za-z][A-Za-z0-9_]*-[0-9]+")))
+            require(after == null || after.matches(Regex("[A-Za-z][A-Za-z0-9_-]{0,80}-[0-9]{1,12}")))
             check(data.errors.isEmpty()) { "Storyoverzicht tijdelijk niet volledig beschikbaar" }
             val selected = data.issues.asSequence().filter { it.issueType.name == "STORY" && (after == null || it.key > after) }
                 .sortedBy { it.key }.take(51).toList()
