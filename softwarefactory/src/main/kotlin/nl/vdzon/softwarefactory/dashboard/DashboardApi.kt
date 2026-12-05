@@ -6,6 +6,7 @@ import nl.vdzon.softwarefactory.dashboard.models.*
 interface DashboardQueries {
     fun dashboard(): DashboardPageData
     fun stories(): StoriesPageData
+    fun assistantStories(after: String?): AssistantStoriesPage = AssistantStoriesPage.from(stories(), after)
     fun storyDetail(storyKey: String): StoryDetailPageData
     fun productFactoryStories(filter: ProductFactoryStoryFilter): ProductFactoryStoriesPageData
     fun myActions(): MyActionsPageData

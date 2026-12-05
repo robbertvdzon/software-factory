@@ -34,6 +34,11 @@ class DashboardQueryController(
     @GetMapping("/stories")
     fun stories() = dashboard.stories()
 
+    /** Afzonderlijke compacte leesroute; de bestaande frontendlijst blijft compleet. */
+    @GetMapping("/stories/assistant-page")
+    fun assistantStories(@RequestParam(required = false) after: String?) = ResponseEntity.ok()
+        .header("Cache-Control", "no-store").body(dashboard.assistantStories(after))
+
     @GetMapping("/stories/{storyKey}")
     fun storyDetail(@PathVariable storyKey: String) = dashboard.storyDetail(storyKey)
 
