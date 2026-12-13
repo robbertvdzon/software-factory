@@ -3,6 +3,7 @@
   "projects": {
     "agent-runtime": "robbertvdzon/agent-runtime",
     "backup": "robbertvdzon/backup",
+    "budget": "robbertvdzon/budget",
     "facturatie": "robbertvdzon/facturatie",
     "hkh": "robbertvdzon/hkh",
     "hkh-autopilot": "robbertvdzon/hkh-autopilot",
